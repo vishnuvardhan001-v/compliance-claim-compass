@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Decisions
+- Demo legal content lives in src/lib/demo-data.ts and is fictional; every claim carries a clauseId resolved via resolveSource, null renders "Unverified—source required." Why: no claim without an exact source.
+- No backend, APIs or login: prototype runs on local data only.
